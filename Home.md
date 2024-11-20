@@ -56,6 +56,9 @@ Prototipos de Baja Fidelidad
 
 ![Cargando](https://github.com/SiriusLS/Trabajo3Android/blob/master/Git/WireFrame.png)
 
+#### **Casos de uso**
+![](https://github.com/SiriusLS/Trabajo3Android/blob/master/Git/CasosDeUso.png)
+
 
 
 
