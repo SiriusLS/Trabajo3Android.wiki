@@ -11,6 +11,7 @@ Diseño accesible y minimalista para facilitar el uso.
 - Todos los casos están directamente conectados al nodo del menú principal.
 
 **Preview**
+
 ![Cargando](https://github.com/SiriusLS/Trabajo3Android/blob/master/Git/PantallaMenu.png)
 
 
@@ -22,6 +23,7 @@ La pantalla de detalle de producto permite al usuario visualizar información es
 - "Filtrar productos" es opcional y se asocia a "Ver lista de productos". 
 
 **Preview**
+
 ![Cargando](https://github.com/SiriusLS/Trabajo3Android/blob/master/Git/PantallaProducto.png)
 
 #### **Requerimiento pantalla de carrito de compras:**
@@ -33,6 +35,8 @@ permite al usuario gestionar los productos añadidos para su compra. Muestra una
 
 
 **Preview**
+
+
 ![Cargando](https://github.com/SiriusLS/Trabajo3Android/blob/master/Git/PantallaCarrito.png)
 
 #### **Requerimiento pantalla de lista de deseos: **
@@ -44,10 +48,12 @@ permite al usuario guardar productos que le interesan para futuras consultas o c
 
 
 **Preview**
+
 ![Cargando](https://github.com/SiriusLS/Trabajo3Android/blob/master/Git/PantallaListaDeDeseos.png)
 
 Prototipos de Baja Fidelidad
 **Preview**
+
 ![Cargando](https://github.com/SiriusLS/Trabajo3Android/blob/master/Git/WireFrame.png)
 
 
