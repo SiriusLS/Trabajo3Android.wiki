@@ -63,7 +63,7 @@ Prototipos de Baja Fidelidad
 
 
 
-#############  **Requerimientos técnicos**
+####  **Requerimientos técnicos**
 Cliente Android
 Lenguaje: Kotlin
 Framework UI: Jetpack Compose
