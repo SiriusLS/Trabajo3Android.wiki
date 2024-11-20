@@ -19,6 +19,24 @@ La pantalla de detalle de producto permite al usuario visualizar información es
 Requerimiento pantalla de carrito de compras:
 permite al usuario gestionar los productos añadidos para su compra. Muestra una lista de productos con detalles como imagen, nombre, precio y cantidad seleccionada. Además, ofrece la posibilidad de modificar la cantidad de productos o eliminarlos del carrito. Incluye un botón para continuar con el proceso de compra, proporcionando un resumen claro y accesible de los productos seleccionados.
 
+![Cargando](https://github.com/SiriusLS/Trabajo3Android/blob/master/Git/PantallaCarrito.png)
+
+Requerimiento pantalla de lista de deseos: 
+permite al usuario guardar productos que le interesan para futuras consultas o compras. Muestra una lista de productos con detalles como nombre, precio e imagen. Los usuarios también pueden agregar notas personalizadas a cada producto. Esta funcionalidad facilita organizar y gestionar productos favoritos o de interés de forma sencilla.
+
+![Cargando](https://github.com/SiriusLS/Trabajo3Android/blob/master/Git/PantallaListaDeDeseos.png)
+
+Prototipos de Baja Fidelidad
+
+![Cargando](https://github.com/SiriusLS/Trabajo3Android/blob/master/Git/WireFrame.png)
+
+
+
+
+
+
+
+
 
 
 
