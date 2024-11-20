@@ -1,0 +1,26 @@
+URBAN es la aplicación que conecta a vendedores y compradores en un entorno moderno y dinámico. Pensada para apoyar a las pymes urbanas, ofrece una plataforma donde pueden exhibir y comercializar sus productos fácilmente. Los usuarios disfrutan de una experiencia intuitiva, con acceso rápido a una amplia variedad de productos y herramientas que facilitan el proceso de compra y venta. Con URBAN, potenciamos el comercio local y transformamos la manera de vender en la ciudad.
+
+![Cargando](https://github.com/SiriusLS/Trabajo3Android/blob/master/Git/Logo.png)
+
+Requerimiento: Menu
+
+El menú es la pantalla principal de navegación, con una barra inferior que permite acceder al inicio, carrito y lista de deseos. Su diseño es simple e intuitivo, facilitando el acceso rápido a las funciones clave de la aplicación.
+Navegación rápida mediante los íconos inferiores.
+Diseño accesible y minimalista para facilitar el uso.
+
+![Cargando](https://github.com/SiriusLS/Trabajo3Android/blob/master/Git/PantallaMenu.png)
+
+
+Requerimiento: Pantalla Producto
+La pantalla de detalle de producto permite al usuario visualizar información específica de un producto seleccionado. Muestra el nombre, la imagen, el precio, la cantidad seleccionable y una descripción detallada del producto. Incluye un botón para añadir el producto al carrito y una opción para marcarlo como favorito, facilitando la interacción del usuario con el producto y mejorando la experiencia de compra.
+
+![Cargando](https://github.com/SiriusLS/Trabajo3Android/blob/master/Git/PantallaProducto.png)
+
+Requerimiento pantalla de carrito de compras:
+permite al usuario gestionar los productos añadidos para su compra. Muestra una lista de productos con detalles como imagen, nombre, precio y cantidad seleccionada. Además, ofrece la posibilidad de modificar la cantidad de productos o eliminarlos del carrito. Incluye un botón para continuar con el proceso de compra, proporcionando un resumen claro y accesible de los productos seleccionados.
+
+
+
+
+
+
