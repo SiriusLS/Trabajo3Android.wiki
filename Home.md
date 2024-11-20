@@ -39,7 +39,7 @@ permite al usuario gestionar los productos añadidos para su compra. Muestra una
 
 ![Cargando](https://github.com/SiriusLS/Trabajo3Android/blob/master/Git/PantallaCarrito.png)
 
-#### **Requerimiento pantalla de lista de deseos: **
+#### **Requerimiento pantalla de lista de deseos:**
 permite al usuario guardar productos que le interesan para futuras consultas o compras. Muestra una lista de productos con detalles como nombre, precio e imagen. Los usuarios también pueden agregar notas personalizadas a cada producto. Esta funcionalidad facilita organizar y gestionar productos favoritos o de interés de forma sencilla.
 
 #### **Relaciones**:
