@@ -63,7 +63,13 @@ Prototipos de Baja Fidelidad
 
 
 
-
+#############  **Requerimientos técnicos**
+Cliente Android
+Lenguaje: Kotlin
+Framework UI: Jetpack Compose
+Consumo de API: Retrofit
+Gestión de imágenes: Coil
+Compatibilidad: Mínimo Android 8.1 (API 27), recomendado Android 13 (API 34)
 
 
 
